@@ -1,0 +1,36 @@
+# Local configuration and credentials
+/.env
+/.env.*
+!/.env.example
+/auth.json
+
+# Installed dependencies
+/vendor/
+/.phpunit.cache/
+
+# Local databases and app data
+*.sqlite
+*.sqlite-*
+*.sqlite3
+*.sqlite3-*
+/storage/app/trails/
+/storage/app/trail-trash/
+/storage/app/timezones/
+/timezones.geojson.zip
+
+# Laravel runtime files
+/bootstrap/cache/*
+!/bootstrap/cache/.gitkeep
+/storage/framework/cache/*
+!/storage/framework/cache/data/
+/storage/framework/cache/data/*
+!/storage/framework/cache/data/.gitkeep
+/storage/framework/sessions/*
+!/storage/framework/sessions/.gitkeep
+/storage/framework/views/*
+!/storage/framework/views/.gitkeep
+/storage/logs/*
+!/storage/logs/.gitkeep
+*.log
+
+/storage/app/trail-staging/
